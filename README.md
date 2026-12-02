@@ -21,6 +21,20 @@ npm run dev
 
 Хөгжүүлэлтийн сервер `http://localhost:3000` дээр ажиллана.
 
+## GitHub Pages дээр байрлуулах
+
+`main` салбарт push хийхэд GitHub Actions Next.js-ийн static export-ийг үүсгэж,
+GitHub Pages-д автоматаар байрлуулна. Workflow нь мөн `workflow_dispatch`-аар
+гараар ажиллуулах боломжтой. Сайтын хаяг:
+
+`https://altangerel-dev.github.io/MOBILE-Minii_app_Math-formula-/`
+
+Supabase-ийн cloud sync-ийг Pages build дээр ашиглахын тулд repository-ийн
+Settings → Secrets and variables → Actions → Variables хэсэгт
+`NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` утгуудыг
+нэмнэ. Эдгээр утга тохируулаагүй үед сайт local горимд ажиллаж, өгөгдөл browser
+дээр хадгалагдана.
+
 ## Supabase тохируулах
 
 1. `npx supabase@latest login` командаар CLI-д нэвтэрнэ.
